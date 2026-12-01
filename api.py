@@ -30,7 +30,8 @@ app.add_middleware(
     CORSMiddleware,
     allow_origins=[
         "http://localhost:3000",
-        "http://127.0.0.1:3000"
+        "http://127.0.0.1:3000",
+        "https://trip-fit-korea-web.vercel.app"
     ],
     allow_credentials=False,
     allow_methods=["GET", "POST"],
