@@ -1,0 +1,38 @@
+
+.env
+
+
+# Secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Next.js
+node_modules/
+.next/
+out/
+.vercel/
+*.tsbuildinfo
+
+# Backups
+*.bak
+*.backup
+*backup*
+*_before_*.py
+
+# Data: keep only production dataset
+*.csv
+!places_final.csv
+
+# Other files
+*.xlsx
+*.log
+extra_data/
+github_submission/
